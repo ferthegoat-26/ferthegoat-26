@@ -7,5 +7,5 @@
 - 💬 Ask me about nothing
 - 📫 How to reach me: don't
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: hazhir is gay
+- ⚡ Fun fact: hazhir is 
 
